@@ -1,7 +1,7 @@
 Subloader settings are accessed from the `Settings` button in the Subloader GUI. They are saved in a JSON file. The name and location of the JSON file depends on the version of Subloader you are using:
 
-* Installer - Subloader installed by the installer will keep the config file in `%AppData%/Subloader/config.json`. This will most likely resolve to `C:\Users\UserName\AppData\Roaming`.
-* Portable - portable version of the app will keep and expect the JSON config file `subLoadConfig.json` to be in the same directory as the executable.
+* **Installer** - Subloader installed by the installer will keep the config file in `%AppData%/Subloader/config.json`. This will most likely resolve to `C:\Users\UserName\AppData\Roaming`.
+* **Portable** - portable version of the app will keep and expect the JSON config file `subLoadConfig.json` to be in the same directory as the executable.
 
 _**If Subloader for any reason can't parse, access or find the config file, it will use the default settings.**_
 
