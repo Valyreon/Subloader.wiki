@@ -1,6 +1,6 @@
 OpenSubtitlesSharp is a .NET library I developed for the Subloader application. It enables the developer to send requests to most useful OpenSubtitles API endpoints specified **[here](https://opensubtitles.stoplight.io/docs/opensubtitles-api/e3750fd63a100-getting-started)**.
 
-It is available as a **[NuGet package]()**.
+It is available as a **[NuGet package](https://www.nuget.org/packages/OpenSubtitlesSharp/1.0.0)**.
 
 The implemented endpoints include `Login`, `Logout`, `Search`(by file or query), `Download`, `Get Languages`, `Get Formats` and `Get User Info`.
 
